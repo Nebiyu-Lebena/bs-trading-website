@@ -630,3 +630,33 @@ footer .developer-credit i {
         padding: 8px 10px !important;
     }
 }
+
+/* Keep footer sections side by side on tablets */
+@media (min-width: 481px) and (max-width: 850px) {
+
+    .site-footer {
+        display: grid !important;
+        grid-template-columns: 1fr 1.4fr 1fr !important;
+        align-items: center !important;
+        justify-items: stretch !important;
+        gap: 12px !important;
+        padding: 20px 3% !important;
+    }
+
+    .site-footer .footer-copyright {
+        justify-self: start !important;
+        text-align: left !important;
+    }
+
+    .site-footer .social-links {
+        justify-self: center !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+    }
+
+    .site-footer .developer-credit {
+        justify-self: end !important;
+        align-items: flex-end !important;
+        text-align: right !important;
+    }
+}
