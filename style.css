@@ -533,3 +533,43 @@ footer .developer-credit i {
         gap: 14px !important;
     }
 }
+
+/* ===== TABLET FOOTER FIX ===== */
+@media (min-width: 481px) and (max-width: 1024px) {
+
+    .site-footer {
+        padding: 20px 3%;
+        gap: 12px;
+    }
+
+    .site-footer .social-links {
+        gap: 10px;
+    }
+
+    .site-footer .social-links a {
+        font-size: 10px;
+        gap: 5px;
+    }
+
+    .site-footer .social-links svg {
+        width: 15px !important;
+        height: 15px !important;
+    }
+
+    .site-footer .developer-credit span,
+    .site-footer .developer-credit small {
+        font-size: 9px;
+    }
+
+    .site-footer .developer-credit p {
+        font-size: 12px;
+    }
+
+    .site-footer .portfolio-button {
+        font-size: 10px;
+    }
+
+    .site-footer .footer-copyright {
+        font-size: 10px;
+    }
+}
