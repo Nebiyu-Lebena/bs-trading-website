@@ -573,3 +573,60 @@ footer .developer-credit i {
         font-size: 10px;
     }
 }
+
+/* ===== TABLET FOOTER ALIGNMENT ===== */
+@media (min-width: 481px) and (max-width: 1024px) {
+
+    .site-footer {
+        display: grid !important;
+        grid-template-columns: 1fr 1.4fr 1fr !important;
+        align-items: center !important;
+        gap: 8px !important;
+        padding: 18px 3% !important;
+    }
+
+    .site-footer .footer-copyright {
+        justify-self: start !important;
+        text-align: left !important;
+        font-size: 10px !important;
+    }
+
+    .site-footer .social-links {
+        justify-self: center !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 8px !important;
+    }
+
+    .site-footer .social-links a {
+        font-size: 10px !important;
+        gap: 5px !important;
+    }
+
+    .site-footer .social-links svg {
+        width: 16px !important;
+        height: 16px !important;
+    }
+
+    .site-footer .developer-credit {
+        justify-self: end !important;
+        align-items: flex-end !important;
+        text-align: right !important;
+        gap: 3px !important;
+    }
+
+    .site-footer .developer-credit span,
+    .site-footer .developer-credit small {
+        font-size: 8px !important;
+    }
+
+    .site-footer .developer-credit p {
+        font-size: 11px !important;
+    }
+
+    .site-footer .portfolio-button {
+        font-size: 9px !important;
+        padding: 8px 10px !important;
+    }
+}
