@@ -273,34 +273,34 @@ h2 em{color:var(--olive);font-style:normal}
     object-fit: contain;
 }
 
-/* SOCIAL MEDIA */
-.social-links {
-    display: flex;
+
+/* FIX AGRICULTURE PAGE SOCIAL ICON SIZE */
+body.agriculture-page .footer-social {
+    display: flex !important;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
     gap: 18px;
 }
 
-.social-links a {
-    display: inline-flex;
+body.agriculture-page .footer-social a {
+    display: inline-flex !important;
     align-items: center;
     gap: 8px;
-    color: #315b76;
-    text-decoration: none;
-    font-weight: 600;
+    font-size: 13px;
 }
 
-.social-links a:hover {
-    color: #1686a8;
-    text-decoration: underline;
+body.agriculture-page .footer-social svg {
+    width: 18px !important;
+    height: 18px !important;
+    min-width: 18px !important;
+    min-height: 18px !important;
+    max-width: 18px !important;
+    max-height: 18px !important;
+    flex: 0 0 18px !important;
+    display: block !important;
 }
 
-.social-links svg {
-    width: 24px;
-    height: 24px;
-    flex-shrink: 0;
-}
 
 /* MOBILE RESPONSIVENESS */
 @media (max-width: 760px) {
