@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f1e6"/><stop offset="1" stop-color="#e2e5d7"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d5b66b"/><stop offset="1" stop-color="#a67b2b"/></linearGradient></defs>
+<rect width="1200" height="700" fill="url(#bg)"/>
+<circle cx="940" cy="160" r="110" fill="#fff" opacity=".55"/>
+<path d="M0 530 Q280 475 560 535 T1200 520 V700 H0Z" fill="#d6d9c9"/>
+<g transform="translate(120 210)">
+ <rect x="40" y="115" width="550" height="245" rx="12" fill="#657444"/>
+ <path d="M75 145 V330 M125 145 V330 M175 145 V330 M225 145 V330 M275 145 V330 M325 145 V330 M375 145 V330 M425 145 V330 M475 145 V330 M525 145 V330" stroke="#dce2ce" stroke-width="7" opacity=".65"/>
+ <rect x="40" y="105" width="550" height="18" rx="5" fill="#3d4b2e"/>
+ <rect x="625" y="185" width="170" height="175" rx="8" fill="url(#gold)"/>
+ <path d="M650 210 V335 M685 210 V335 M720 210 V335 M755 210 V335" stroke="#fff2d0" stroke-width="6" opacity=".7"/>
+ <path d="M625 185 L700 120 L795 185" fill="#b58b35"/>
+ <circle cx="855" cy="80" r="62" fill="#fff" stroke="#b58b35" stroke-width="9"/>
+ <path d="M793 80 H917 M855 18 C820 55 820 105 855 142 M855 18 C890 55 890 105 855 142" fill="none" stroke="#657444" stroke-width="5"/>
+ <path d="M820 35 Q855 80 890 35 M820 125 Q855 80 890 125" fill="none" stroke="#657444" stroke-width="4"/>
+ <path d="M30 390 H820" stroke="#aeb49f" stroke-width="8" stroke-linecap="round"/>
+ <path d="M185 55 L260 10 L330 55" fill="none" stroke="#b58b35" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M260 10 V85" stroke="#b58b35" stroke-width="12" stroke-linecap="round"/>
+</g>
+<text x="600" y="630" font-family="Arial,sans-serif" font-size="36" font-weight="700" letter-spacing="7" fill="#424b37" text-anchor="middle">IMPORT &amp; EXPORT</text>
+</svg>

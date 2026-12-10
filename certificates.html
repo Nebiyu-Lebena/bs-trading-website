@@ -1,0 +1,395 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Company certificates and recognition | BS Trading PLC">
+
+    <title>Certificates &amp; Recognition | BS Trading PLC</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* CERTIFICATE GALLERY */
+        .certificate-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 24px;
+            align-items: stretch;
+            width: 100%;
+        }
+
+        .certificate-grid .certificate-card {
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+            height: 100%;
+            overflow: hidden;
+            background: #ffffff;
+        }
+
+        /* Equal image containers */
+        .certificate-grid .certificate-card > a:first-child {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 250px;
+            min-height: 250px;
+            padding: 14px;
+            box-sizing: border-box;
+            overflow: hidden;
+            background: #f3f5f6;
+        }
+
+        /* Keep the complete certificate visible */
+        .certificate-grid .certificate-card > a:first-child img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            object-position: center;
+        }
+
+        /* Equal card information layout */
+        .certificate-grid .certificate-card-info {
+            display: flex;
+            flex: 1;
+            flex-direction: column;
+            align-items: flex-start;
+            padding: 16px;
+        }
+
+        .certificate-grid .certificate-card-info h2 {
+            margin-bottom: 14px;
+        }
+
+        .certificate-grid .certificate-open {
+            margin-top: auto;
+        }
+
+        /* TABLET */
+        @media (max-width: 900px) {
+            .certificate-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 20px;
+            }
+        }
+
+        /* MOBILE */
+        @media (max-width: 560px) {
+            .certificate-grid {
+                grid-template-columns: 1fr;
+                gap: 22px;
+            }
+
+            .certificate-grid .certificate-card > a:first-child {
+                height: 240px;
+                min-height: 240px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <a class="logo" href="index.html#home">
+        <img src="assets/bs-trading-logo-only.png"
+             alt="BS Trading PLC logo"
+             data-en-alt="BS Trading PLC logo"
+             data-am-alt="የቢኤስ ትሬዲንግ አርማ">
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Open navigation"
+            aria-expanded="false">☰</button>
+
+    <nav id="navigation">
+        <a href="index.html#home" data-en="Home" data-am="መነሻ">Home</a>
+        <a href="index.html#sectors" data-en="Sectors" data-am="ዘርፎች">Sectors</a>
+        <a href="construction.html#construction-projects" data-en="Projects" data-am="ፕሮጀክቶች">Projects</a>
+        <a href="project-videos.html" data-en="Videos" data-am="ቪዲዮዎች">Videos</a>
+        <a href="certificates.html" data-en="Certificates" data-am="ሰርተፍኬቶች">Certificates</a>
+        <a href="contact.html" data-en="Contact" data-am="ያግኙን">Contact</a>
+
+        <button id="languageToggle" type="button"
+                aria-label="Change language">አማ</button>
+    </nav>
+</header>
+
+<main>
+
+    <!-- PAGE HERO -->
+    <section class="sector-hero">
+        <div class="sector-hero-inner">
+
+            <div class="breadcrumb">
+                <a href="index.html"
+                   data-en="HOME"
+                   data-am="መነሻ">HOME</a>
+                /
+                <span data-en="CERTIFICATES"
+                      data-am="ሰርተፍኬቶች">CERTIFICATES</span>
+            </div>
+
+            <span class="section-label"
+                  data-en="COMPANY DOCUMENTATION"
+                  data-am="የድርጅት ሰነዶች">
+                COMPANY DOCUMENTATION
+            </span>
+
+            <h1 data-en="Certificates & Recognition"
+                data-am="ሰርተፍኬቶችና እውቅናዎች">
+                Certificates &amp; Recognition
+            </h1>
+
+            <p data-en="Selected certificates and recognition documents supplied by the company."
+               data-am="በድርጅቱ የቀረቡ የተመረጡ ሰርተፍኬቶችና የእውቅና ሰነዶች።">
+                Selected certificates and recognition documents supplied by the company.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- CERTIFICATE GALLERY -->
+    <section class="detail-section">
+
+        <div class="certificate-grid">
+
+            <!-- CERTIFICATE 01 -->
+            <article class="certificate-card">
+
+                <a href="assets/certificates/contractor-recognition.jpg"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="assets/certificates/contractor-recognition.jpg"
+                         alt="Company Registration and Recognition"
+                         loading="lazy">
+                </a>
+
+                <div class="certificate-card-info">
+
+                    <h2 data-en="Company Registration & Recognition"
+                        data-am="የድርጅት ምዝገባና እውቅና">
+                        Company Registration &amp; Recognition
+                    </h2>
+
+                    <a class="certificate-open"
+                       href="assets/certificates/contractor-recognition.jpg"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       data-en="View full image ↗"
+                       data-am="ሙሉ ምስሉን ይመልከቱ ↗">
+                        View full image ↗
+                    </a>
+
+                </div>
+            </article>
+
+
+            <!-- CERTIFICATE 02 -->
+            <article class="certificate-card">
+
+                <a href="assets/certificates/community-recognition-certificate.jpg"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="assets/certificates/community-recognition-certificate.jpg"
+                         alt="Community Recognition"
+                         loading="lazy">
+                </a>
+
+                <div class="certificate-card-info">
+
+                    <h2 data-en="Community Recognition"
+                        data-am="የማህበረሰብ እውቅና">
+                        Community Recognition
+                    </h2>
+
+                    <a class="certificate-open"
+                       href="assets/certificates/community-recognition-certificate.jpg"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       data-en="View full image ↗"
+                       data-am="ሙሉ ምስሉን ይመልከቱ ↗">
+                        View full image ↗
+                    </a>
+
+                </div>
+            </article>
+
+
+            <!-- CERTIFICATE 03 -->
+            <article class="certificate-card">
+
+                <a href="assets/certificates/regional-recognition-certificate.jpg"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="assets/certificates/regional-recognition-certificate.jpg"
+                         alt="Regional Recognition"
+                         loading="lazy">
+                </a>
+
+                <div class="certificate-card-info">
+
+                    <h2 data-en="Regional Recognition"
+                        data-am="የክልል እውቅና">
+                        Regional Recognition
+                    </h2>
+
+                    <a class="certificate-open"
+                       href="assets/certificates/regional-recognition-certificate.jpg"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       data-en="View full image ↗"
+                       data-am="ሙሉ ምስሉን ይመልከቱ ↗">
+                        View full image ↗
+                    </a>
+
+                </div>
+            </article>
+
+
+            <!-- CERTIFICATE 04 -->
+            <article class="certificate-card">
+
+                <a href="assets/certificates/25-year-recognition-certificate.jpg"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="assets/certificates/25-year-recognition-certificate.jpg"
+                         alt="25-Year Recognition"
+                         loading="lazy">
+                </a>
+
+                <div class="certificate-card-info">
+
+                    <h2 data-en="25-Year Recognition"
+                        data-am="የ25 ዓመት እውቅና">
+                        25-Year Recognition
+                    </h2>
+
+                    <a class="certificate-open"
+                       href="assets/certificates/25-year-recognition-certificate.jpg"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       data-en="View full image ↗"
+                       data-am="ሙሉ ምስሉን ይመልከቱ ↗">
+                        View full image ↗
+                    </a>
+
+                </div>
+            </article>
+
+
+            <!-- CERTIFICATE 05 -->
+            <article class="certificate-card">
+
+                <a href="assets/certificates/ovid-group-appreciation-certificate.jpg"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="assets/certificates/ovid-group-appreciation-certificate.jpg"
+                         alt="OVID Group Appreciation"
+                         loading="lazy">
+                </a>
+
+                <div class="certificate-card-info">
+
+                    <h2 data-en="OVID Group Appreciation"
+                        data-am="የOVID ግሩፕ ምስጋና">
+                        OVID Group Appreciation
+                    </h2>
+
+                    <a class="certificate-open"
+                       href="assets/certificates/ovid-group-appreciation-certificate.jpg"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       data-en="View full image ↗"
+                       data-am="ሙሉ ምስሉን ይመልከቱ ↗">
+                        View full image ↗
+                    </a>
+
+                </div>
+            </article>
+
+        </div>
+
+
+        <!-- PAGE NAVIGATION -->
+        <div class="detail-actions">
+
+            <a class="outline-button"
+               href="index.html#credentials"
+               data-en="Back to Credentials"
+               data-am="ወደ የድርጅት ሰነዶች ተመለስ">
+                Back to Credentials
+            </a>
+
+            <a class="outline-button"
+               href="index.html#sectors"
+               data-en="Back to all sectors"
+               data-am="ወደ ሁሉም ዘርፎች ተመለስ">
+                Back to all sectors
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <p>
+        © <span id="year">2026</span> BS Trading PLC.
+        <span data-en="All Rights Reserved."
+              data-am="መብቱ በሕግ የተጠበቀ ነው።">
+            All Rights Reserved.
+        </span>
+    </p>
+
+    <div class="developer-credit">
+
+        <span data-en="Website Designed &amp; Developed by"
+              data-am="ድረ-ገጹ የተነደፈውና የተገነባው በ">
+            Website Designed &amp; Developed by
+        </span>
+
+        <p>Nebiyu Lebena</p>
+
+        <small data-en="Frontend Developer | Digital Creator"
+               data-am="የፊት ገጽ ገንቢ | ዲጂታል ፈጣሪ">
+            Frontend Developer | Digital Creator
+        </small>
+
+        <a class="portfolio-button"
+           href="https://nebiyu-lebena.github.io/Portifolio/"
+           target="_blank"
+           rel="noopener noreferrer"
+           data-en="Visit Developer Portfolio →"
+           data-am="የገንቢውን ፖርትፎሊዮ ይጎብኙ →">
+            Visit Developer Portfolio →
+        </a>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

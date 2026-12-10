@@ -1,0 +1,808 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Contact BS Trading PLC for business inquiries, partnerships and general information.">
+
+    <title>Contact Us | BS Trading PLC</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* CONTACT PAGE */
+        .contact-page {
+            background: #ffffff;
+        }
+
+        .contact-page-hero {
+            padding: 75px 6% 65px;
+            background: #f4f7f8;
+        }
+
+        .contact-page-hero-inner {
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        .contact-page-hero .breadcrumb {
+            margin-bottom: 25px;
+        }
+
+        .contact-page-hero h1 {
+            margin: 12px 0;
+            font-size: clamp(32px, 5vw, 50px);
+        }
+
+        .contact-page-hero p {
+            max-width: 650px;
+            line-height: 1.8;
+        }
+
+        .contact-page-content {
+            max-width: 1150px;
+            margin: 55px auto;
+            padding: 0 24px;
+        }
+
+        .contact-page-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+            gap: 30px;
+            align-items: start;
+        }
+
+        .contact-info-panel,
+        .contact-form-panel {
+            padding: 30px;
+            background: #f7f9fa;
+            border: 1px solid #e7ecef;
+            border-radius: 16px;
+            min-width: 0;
+        }
+
+        .contact-info-panel h2,
+        .contact-form-panel h2 {
+            margin: 10px 0 12px;
+            font-size: 25px;
+        }
+
+        .contact-intro {
+            line-height: 1.8;
+            color: #66727a;
+            margin-bottom: 25px;
+        }
+
+        /* CONTACT DETAILS */
+        .contact-method {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            margin: 20px 0;
+            padding: 15px;
+            background: #ffffff;
+            border: 1px solid #e8edef;
+            border-radius: 12px;
+        }
+
+        .contact-method-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 42px;
+            height: 42px;
+            flex: 0 0 42px;
+            background: #eaf3f6;
+            color: #28718c;
+            border-radius: 10px;
+        }
+
+        .contact-method-icon svg {
+            width: 21px;
+            height: 21px;
+        }
+
+        .contact-method-content {
+            min-width: 0;
+        }
+
+        .contact-method-content strong {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .contact-method-content a,
+        .contact-method-content span {
+            color: #53636d;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+            line-height: 1.7;
+        }
+
+        .contact-method-content a:hover {
+            color: #1686a8;
+            text-decoration: underline;
+        }
+
+        /* SOCIAL MEDIA */
+        .contact-social-area {
+            margin-top: 30px;
+            padding-top: 25px;
+            border-top: 1px solid #e0e7e9;
+        }
+
+        .contact-social-area h3 {
+            margin-bottom: 16px;
+        }
+
+        .contact-social-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .contact-social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 11px 16px;
+            background: #ffffff;
+            color: #315b76;
+            border: 1px solid #dce5e8;
+            border-radius: 9px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.2s ease;
+        }
+
+        .contact-social-links a:hover {
+            background: #eaf3f6;
+            border-color: #9fc4d1;
+            transform: translateY(-2px);
+        }
+
+        .contact-social-links svg {
+            width: 21px;
+            height: 21px;
+            flex-shrink: 0;
+        }
+
+        /* ENTERTAINMENT QR CARD */
+        .entertainment-qr-card {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-top: 25px;
+            padding: 16px;
+            background: #ffffff;
+            border: 1px solid #e2e8eb;
+            border-radius: 12px;
+        }
+
+        .entertainment-qr-card img {
+            display: block;
+            width: 112px;
+            height: 112px;
+            flex: 0 0 112px;
+            padding: 5px;
+            box-sizing: border-box;
+            object-fit: contain;
+            background: #ffffff;
+            border: 1px solid #e6e6e6;
+            border-radius: 8px;
+        }
+
+        .entertainment-qr-info {
+            min-width: 0;
+        }
+
+        .entertainment-qr-info h3 {
+            margin: 0 0 7px;
+            font-size: 16px;
+        }
+
+        .entertainment-qr-info p {
+            margin: 0 0 10px;
+            color: #697780;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .entertainment-qr-info a {
+            color: #28718c;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .entertainment-qr-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* CONTACT FORM */
+        .contact-form-panel form {
+            margin-top: 23px;
+        }
+
+        .contact-form-panel .form-group {
+            margin-bottom: 18px;
+        }
+
+        .contact-form-panel label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .contact-form-panel input,
+        .contact-form-panel textarea {
+            display: block;
+            width: 100%;
+            padding: 13px 15px;
+            box-sizing: border-box;
+            border: 1px solid #d9e1e5;
+            border-radius: 9px;
+            background: #ffffff;
+            color: #263943;
+            font: inherit;
+            outline: none;
+            transition: border-color 0.2s ease;
+        }
+
+        .contact-form-panel input:focus,
+        .contact-form-panel textarea:focus {
+            border-color: #408ba5;
+            box-shadow: 0 0 0 3px rgba(64, 139, 165, 0.1);
+        }
+
+        .contact-form-panel textarea {
+            min-height: 155px;
+            resize: vertical;
+        }
+
+        .contact-form-panel input::placeholder,
+        .contact-form-panel textarea::placeholder {
+            color: #9aa5aa;
+        }
+
+        .contact-form-panel .form-submit {
+            width: 100%;
+            border: 0;
+            cursor: pointer;
+            font: inherit;
+            font-weight: 600;
+        }
+
+        .email-help {
+            margin-top: 12px;
+            color: #718087;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 850px) {
+            .contact-page-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 520px) {
+            .contact-page-hero {
+                padding: 50px 6%;
+            }
+
+            .contact-page-content {
+                margin: 35px auto;
+                padding: 0 16px;
+            }
+
+            .contact-info-panel,
+            .contact-form-panel {
+                padding: 20px;
+            }
+
+            .entertainment-qr-card {
+                gap: 12px;
+                padding: 12px;
+            }
+
+            .entertainment-qr-card img {
+                width: 92px;
+                height: 92px;
+                flex-basis: 92px;
+            }
+
+            .contact-social-links a {
+                flex: 1 1 auto;
+            }
+        }
+    </style>
+</head>
+
+<body class="contact-page">
+
+<header>
+    <a class="logo" href="index.html#home">
+        <img src="assets/bs-trading-logo-only.png"
+             alt="BS Trading PLC logo"
+             data-en-alt="BS Trading PLC logo"
+             data-am-alt="የቢኤስ ትሬዲንግ አርማ">
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Open navigation"
+            aria-expanded="false">☰</button>
+
+    <nav id="navigation">
+        <a href="index.html#home" data-en="Home" data-am="መነሻ">Home</a>
+        <a href="index.html#sectors" data-en="Sectors" data-am="ዘርፎች">Sectors</a>
+        <a href="construction.html#construction-projects" data-en="Projects" data-am="ፕሮጀክቶች">Projects</a>
+        <a href="project-videos.html" data-en="Videos" data-am="ቪዲዮዎች">Videos</a>
+        <a href="certificates.html" data-en="Certificates" data-am="ሰርተፍኬቶች">Certificates</a>
+        <a href="contact.html" data-en="Contact" data-am="ያግኙን">Contact</a>
+        <button id="languageToggle" type="button" aria-label="Change language">አማ</button>
+    </nav>
+</header>
+
+
+<main>
+
+    <!-- CONTACT HERO -->
+    <section class="contact-page-hero">
+        <div class="contact-page-hero-inner">
+
+            <div class="breadcrumb">
+                <a href="index.html"
+                   data-en="HOME"
+                   data-am="መነሻ">HOME</a>
+                /
+                <span data-en="CONTACT"
+                      data-am="ያግኙን">CONTACT</span>
+            </div>
+
+            <span class="section-label"
+                  data-en="GET IN TOUCH"
+                  data-am="ያግኙን">
+                GET IN TOUCH
+            </span>
+
+            <h1 data-en="Let's Connect."
+                data-am="እንገናኝ።">
+                Let's Connect.
+            </h1>
+
+            <p data-en="Have a business inquiry, partnership opportunity or question? Get in touch with BS Trading PLC through the contact details or inquiry form below."
+               data-am="የንግድ ጥያቄ፣ የሽርክና ዕድል ወይም ጥያቄ አለዎት? ከታች በተቀመጡት የመገኛ መረጃዎች ወይም የጥያቄ ቅጽ ቢኤስ ትሬዲንግን ያግኙ።">
+                Have a business inquiry, partnership opportunity or question? Get in touch with BS Trading PLC through the contact details or inquiry form below.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- CONTACT INFORMATION AND FORM -->
+    <section class="contact-page-content">
+
+        <div class="contact-page-grid">
+
+            <!-- COMPANY CONTACT INFORMATION -->
+            <aside class="contact-info-panel">
+
+                <span class="section-label"
+                      data-en="COMPANY INFORMATION"
+                      data-am="የድርጅቱ መረጃ">
+                    COMPANY INFORMATION
+                </span>
+
+                <h2 data-en="Contact Details"
+                    data-am="የመገኛ መረጃዎች">
+                    Contact Details
+                </h2>
+
+                <p class="contact-intro"
+                   data-en="Reach our team using the contact information below."
+                   data-am="ከታች ባሉት የመገኛ መረጃዎች ቡድናችንን ያግኙ።">
+                    Reach our team using the contact information below.
+                </p>
+
+
+                <!-- PHONE 1 -->
+                <div class="contact-method">
+
+                    <div class="contact-method-icon">
+                        <svg viewBox="0 0 24 24" fill="none"
+                             stroke="currentColor" stroke-width="2"
+                             stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2
+                            19.79 19.79 0 0 1-8.63-3.07
+                            19.5 19.5 0 0 1-6-6
+                            A19.79 19.79 0 0 1 2.12 4.18
+                            2 2 0 0 1 4.11 2h3a2 2 0 0 1
+                            2 1.72c.12.96.36 1.9.7 2.79
+                            a2 2 0 0 1-.45 2.11L8.09 9.91
+                            a16 16 0 0 0 6 6l1.27-1.27
+                            a2 2 0 0 1 2.11-.45
+                            c.89.34 1.83.58 2.79.7
+                            A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                    </div>
+
+                    <div class="contact-method-content">
+                        <strong data-en="Phone"
+                                data-am="ስልክ">Phone</strong>
+
+                        <a href="tel:+251913359524">0913359524</a>
+                    </div>
+
+                </div>
+
+
+                <!-- PHONE 2 -->
+                <div class="contact-method">
+
+                    <div class="contact-method-icon">
+                        <svg viewBox="0 0 24 24" fill="none"
+                             stroke="currentColor" stroke-width="2"
+                             stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2
+                            19.79 19.79 0 0 1-8.63-3.07
+                            19.5 19.5 0 0 1-6-6
+                            A19.79 19.79 0 0 1 2.12 4.18
+                            2 2 0 0 1 4.11 2h3a2 2 0 0 1
+                            2 1.72c.12.96.36 1.9.7 2.79
+                            a2 2 0 0 1-.45 2.11L8.09 9.91
+                            a16 16 0 0 0 6 6l1.27-1.27
+                            a2 2 0 0 1 2.11-.45
+                            c.89.34 1.83.58 2.79.7
+                            A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                    </div>
+
+                    <div class="contact-method-content">
+                        <strong data-en="Alternative Phone"
+                                data-am="ተጨማሪ ስልክ">Alternative Phone</strong>
+
+                        <a href="tel:+251911562111">0911562111</a>
+                    </div>
+
+                </div>
+
+
+                <!-- EMAIL -->
+                <div class="contact-method">
+
+                    <div class="contact-method-icon">
+                        <svg viewBox="0 0 24 24" fill="none"
+                             stroke="currentColor" stroke-width="2"
+                             stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="4" width="20" height="16" rx="2"/>
+                            <path d="m22 7-10 6L2 7"/>
+                        </svg>
+                    </div>
+
+                    <div class="contact-method-content">
+                        <strong data-en="Email Address"
+                                data-am="የኢሜይል አድራሻ">Email Address</strong>
+
+                        <a href="mailto:bsentercmc12@gmail.com">
+                            bsentercmc12@gmail.com
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <!-- OFFICE -->
+                <div class="contact-method">
+
+                    <div class="contact-method-icon">
+                        <svg viewBox="0 0 24 24" fill="none"
+                             stroke="currentColor" stroke-width="2"
+                             stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 10c0 5-8 12-8 12S4 15 4 10
+                            a8 8 0 1 1 16 0z"/>
+                            <circle cx="12" cy="10" r="2.5"/>
+                        </svg>
+                    </div>
+
+                    <div class="contact-method-content">
+                        <strong data-en="Office Address"
+                                data-am="የቢሮ አድራሻ">Office Address</strong>
+
+                        <span data-en="Tigagat Building, Yeka Sub-City, Addis Ababa, Ethiopia"
+                              data-am="ጥጋጋት ህንፃ፣ የየካ ክፍለ ከተማ፣ አዲስ አበባ፣ ኢትዮጵያ">
+                           Tigagat Building 9th floor <br>
+                              22 ጌታሁን በሻ ሕንፃ ፊት ለፊት Addis Ababa, Ethiopia
+                        </span>
+                    </div>
+
+                </div>
+
+
+                <!-- SOCIAL MEDIA -->
+                <div class="contact-social-area">
+
+                    <h3 data-en="Connect with us"
+                        data-am="ከእኛ ጋር ይገናኙ">
+                        Connect with us
+                    </h3>
+
+                    <div class="contact-social-links">
+
+                        <a href="https://www.instagram.com/bs.entertain100"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="Visit Instagram">
+
+                            <svg viewBox="0 0 24 24" fill="none"
+                                 stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                                <circle cx="12" cy="12" r="4"/>
+                                <circle cx="18" cy="6" r="1" fill="currentColor"/>
+                            </svg>
+
+                            <span data-en="Instagram"
+                                  data-am="ኢንስታግራም">Instagram</span>
+                        </a>
+
+
+                        <a href="https://www.linkedin.com/in/bs-entertainment-1042b4406"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="Visit LinkedIn">
+
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M5 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3 9h4v12H3Zm7 0h4v2
+                                c.6-1.2 1.8-2.2 3.7-2.2 3.7 0 4.3 2.4 4.3 5.5V21h-4v-6
+                                c0-1.5-.1-3.4-2.1-3.4s-2.3 1.6-2.3 3.3V21h-4Z"/>
+                            </svg>
+
+                            <span data-en="LinkedIn"
+                                  data-am="ሊንክድኢን">LinkedIn</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BS ENTERTAINMENT QR -->
+                <div class="entertainment-qr-card">
+
+                    <img src="assets/instagram-qr.jpg"
+                         alt="BS Entertainment Instagram QR code"
+                         data-en-alt="BS Entertainment Instagram QR code"
+                         data-am-alt="የቢኤስ ኢንተርቴይመንት ኢንስታግራም QR ኮድ"
+                         loading="lazy">
+
+                    <div class="entertainment-qr-info">
+
+                        <h3 data-en="BS Entertainment"
+                            data-am="ቢኤስ ኢንተርቴይመንት">
+                            BS Entertainment
+                        </h3>
+
+                        <p data-en="Scan to visit the Entertainment Division's Instagram page."
+                           data-am="የመዝናኛ ክፍሉን ኢንስታግራም ገጽ ለመጎብኘት ይህን QR ኮድ ይቃኙ።">
+                            Scan to visit the Entertainment Division's Instagram page.
+                        </p>
+
+                        <a href="https://www.instagram.com/bs.entertain100"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           data-en="Visit Entertainment Instagram →"
+                           data-am="የመዝናኛ ኢንስታግራምን ይጎብኙ →">
+                            Visit Entertainment Instagram →
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+
+            <!-- INQUIRY FORM -->
+            <section class="contact-form-panel" id="inquiry-form">
+
+                <span class="section-label"
+                      data-en="BUSINESS INQUIRIES"
+                      data-am="የንግድ ጥያቄዎች">
+                    BUSINESS INQUIRIES
+                </span>
+
+                <h2 data-en="Send Us a Message"
+                    data-am="መልዕክት ይላኩልን">
+                    Send Us a Message
+                </h2>
+
+                <p class="contact-intro"
+                   data-en="Complete the form below to prepare your inquiry email."
+                   data-am="የጥያቄ ኢሜይልዎን ለማዘጋጀት ከታች ያለውን ቅጽ ይሙሉ።">
+                    Complete the form below to prepare your inquiry email.
+                </p>
+
+
+                <form id="contactForm">
+
+                    <div class="form-group">
+                        <label for="name"
+                               data-en="Full Name"
+                               data-am="ሙሉ ስም">
+                            Full Name
+                        </label>
+
+                        <input type="text"
+                               id="name"
+                               name="name"
+                               placeholder="Enter your full name"
+                               data-en-placeholder="Enter your full name"
+                               data-am-placeholder="ሙሉ ስምዎን ያስገቡ"
+                               autocomplete="name"
+                               required>
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="email"
+                               data-en="Email Address"
+                               data-am="የኢሜይል አድራሻ">
+                            Email Address
+                        </label>
+
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="Enter your email address"
+                               data-en-placeholder="Enter your email address"
+                               data-am-placeholder="የኢሜይል አድራሻዎን ያስገቡ"
+                               autocomplete="email"
+                               required>
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="subject"
+                               data-en="Subject"
+                               data-am="ርዕስ">
+                            Subject
+                        </label>
+
+                        <input type="text"
+                               id="subject"
+                               name="subject"
+                               placeholder="What is your inquiry about?"
+                               data-en-placeholder="What is your inquiry about?"
+                               data-am-placeholder="ጥያቄዎ ስለ ምንድን ነው?"
+                               required>
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="message"
+                               data-en="Your Message"
+                               data-am="መልዕክትዎ">
+                            Your Message
+                        </label>
+
+                        <textarea id="message"
+                                  name="message"
+                                  placeholder="Write your message here..."
+                                  data-en-placeholder="Write your message here..."
+                                  data-am-placeholder="መልዕክትዎን እዚህ ይጻፉ..."
+                                  required></textarea>
+                    </div>
+
+
+                    <button type="submit"
+                            class="gold-button form-submit"
+                            data-en="Continue to Email →"
+                            data-am="ወደ ኢሜይል ይቀጥሉ →">
+                        Continue to Email →
+                    </button>
+
+                    <p class="email-help"
+                       data-en="Your email application will open with your message prepared. Review it and press Send."
+                       data-am="የኢሜይል መተግበሪያዎ በተዘጋጀ መልዕክት ይከፈታል። መልዕክቱን አረጋግጠው ይላኩ።">
+                        Your email application will open with your message prepared. Review it and press Send.
+                    </p>
+
+                </form>
+
+            </section>
+
+        </div>
+
+
+        <div class="detail-actions">
+            <a class="outline-button"
+               href="index.html#sectors"
+               data-en="← Back to all sectors"
+               data-am="← ወደ ሁሉም ዘርፎች ተመለስ">
+                ← Back to all sectors
+            </a>
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <p>
+        © <span id="year">2026</span> BS Trading PLC.
+        <span data-en="All Rights Reserved."
+              data-am="መብቱ በሕግ የተጠበቀ ነው።">
+            All Rights Reserved.
+        </span>
+    </p>
+
+    <div class="developer-credit">
+
+        <span data-en="Website Designed &amp; Developed by"
+              data-am="ድረ-ገጹ የተነደፈውና የተገነባው በ">
+            Website Designed &amp; Developed by
+        </span>
+
+        <p>Nebiyu Lebena</p>
+
+        <small data-en="Frontend Developer | Digital Creator"
+               data-am="የፊት ገጽ ገንቢ | ዲጂታል ፈጣሪ">
+            Frontend Developer | Digital Creator
+        </small>
+
+        <a class="portfolio-button"
+           href="https://nebiyu-lebena.github.io/Portifolio/"
+           target="_blank"
+           rel="noopener noreferrer"
+           data-en="Visit Developer Portfolio →"
+           data-am="የገንቢውን ፖርትፎሊዮ ይጎብኙ →">
+            Visit Developer Portfolio →
+        </a>
+
+    </div>
+
+</footer>
+
+
+<script>
+    /* CONTACT FORM: PREPARE EMAIL */
+    document.getElementById("contactForm").addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        if (!this.reportValidity()) {
+            return;
+        }
+
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const subject = document.getElementById("subject").value.trim();
+        const message = document.getElementById("message").value.trim();
+
+        const emailBody =
+            "Name: " + name + "\n" +
+            "Email: " + email + "\n\n" +
+            "Message:\n" + message;
+
+        const mailtoLink =
+            "mailto:bsentercmc12@gmail.com" +
+            "?subject=" + encodeURIComponent(subject) +
+            "&body=" + encodeURIComponent(emailBody);
+
+        window.location.href = mailtoLink;
+    });
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
