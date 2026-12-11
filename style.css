@@ -731,3 +731,45 @@ footer .developer-credit i {
         justify-content: center !important;
     }
 }
+
+/* CONTACT SECTION — FINAL FIX */
+
+.contact-conversation-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+    align-items: center;
+    column-gap: 20px;
+    width: 100%;
+}
+
+.contact-conversation-title,
+.contact-conversation-details {
+    min-width: 0;
+    width: 100%;
+}
+
+.contact-conversation-details {
+    margin: 0 !important;
+    padding: 0 !important;
+    justify-self: start;
+}
+
+.contact-conversation-details > p {
+    margin-bottom: 18px;
+}
+
+.contact-details {
+    margin-top: 12px;
+}
+
+.contact-details p {
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+    .contact-conversation-layout {
+        grid-template-columns: 1fr;
+        row-gap: 22px;
+    }
+}
