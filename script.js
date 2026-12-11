@@ -106,3 +106,63 @@ if (menuToggle && navigation) {
 const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();
 if (currentLanguage === "am") setLanguage("am");
+const rotatingHeadline = document.getElementById("rotatingHeadline");
+
+if (rotatingHeadline) {
+    const phrases = {
+        en: [
+            "Building Opportunities.",
+            "Creating Value.",
+            "Growing Together."
+        ],
+        am: [
+            "እድሎችን መፍጠር።",
+            "እሴትን ማሳደግ።",
+            "አብረን ማደግ።"
+        ]
+    };
+
+    let index = 0;
+
+    setInterval(() => {
+        const language = document.body.classList.contains("am") ? "am" : "en";
+        const words = phrases[language];
+
+        rotatingHeadline.classList.add("is-changing");
+
+        setTimeout(() => {
+            index = (index + 1) % words.length;
+            rotatingHeadline.textContent = words[index];
+            rotatingHeadline.classList.remove("is-changing");
+        }, 250);
+
+    }, 2800);
+}
+const welcome = document.getElementById("rotatingWelcome");
+const headline = document.getElementById("rotatingHeadline");
+
+if (welcome && headline) {
+    const slides = [
+        ["WELCOME TO BS TRADING PLC", "Building Opportunities."],
+        ["YOUR TRUSTED BUSINESS PARTNER", "Creating Value."],
+        ["GROWING WITH CONFIDENCE", "Growing Together."]
+    ];
+
+    let current = 0;
+
+    setInterval(() => {
+        welcome.classList.add("is-changing");
+        headline.classList.add("is-changing");
+
+        setTimeout(() => {
+            current = (current + 1) % slides.length;
+
+            welcome.textContent = slides[current][0];
+            headline.textContent = slides[current][1];
+
+            welcome.classList.remove("is-changing");
+            headline.classList.remove("is-changing");
+        }, 300);
+
+    }, 3000);
+}
