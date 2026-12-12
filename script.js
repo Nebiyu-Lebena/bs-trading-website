@@ -106,19 +106,19 @@ if (menuToggle && navigation) {
 const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();
 if (currentLanguage === "am") setLanguage("am");
-const rotatingHeadline = document.getElementById("rotatingHeadline");
 
-if (rotatingHeadline) {
-    const phrases = {
+
+if (rotatingHeadline && rotatingWelcome) {
+    const slides = {
         en: [
-            "Building Opportunities.",
-            "Creating Value.",
-            "Growing Together."
+            ["WELCOME TO BS TRADING PLC", "Building Opportunities."],
+            ["YOUR TRUSTED BUSINESS PARTNER", "Creating Value."],
+            ["GROWING WITH CONFIDENCE", "Growing Together."]
         ],
         am: [
-            "እድሎችን መፍጠር።",
-            "እሴትን ማሳደግ።",
-            "አብረን ማደግ።"
+            ["እድሎችን መፍጠር።"],
+            ["የእርስዎ ታማኝ የንግድ አጋር", "እሴትን ማሳደግ።"],
+            ["በመተማመን አብረን ማደግ", "አብረን ማደግ።"]
         ]
     };
 
@@ -126,42 +126,19 @@ if (rotatingHeadline) {
 
     setInterval(() => {
         const language = document.body.classList.contains("am") ? "am" : "en";
-        const words = phrases[language];
+        const currentSlides = slides[language];
 
+        index = (index + 1) % currentSlides.length;
+
+        rotatingWelcome.classList.add("is-changing");
         rotatingHeadline.classList.add("is-changing");
 
         setTimeout(() => {
-            index = (index + 1) % words.length;
-            rotatingHeadline.textContent = words[index];
+            rotatingWelcome.textContent = currentSlides[index][0];
+            rotatingHeadline.textContent = currentSlides[index][1];
+
+            rotatingWelcome.classList.remove("is-changing");
             rotatingHeadline.classList.remove("is-changing");
-        }, 250);
-
-    }, 2800);
-}
-const welcome = document.getElementById("rotatingWelcome");
-const headline = document.getElementById("rotatingHeadline");
-
-if (welcome && headline) {
-    const slides = [
-        ["WELCOME TO BS TRADING PLC", "Building Opportunities."],
-        ["YOUR TRUSTED BUSINESS PARTNER", "Creating Value."],
-        ["GROWING WITH CONFIDENCE", "Growing Together."]
-    ];
-
-    let current = 0;
-
-    setInterval(() => {
-        welcome.classList.add("is-changing");
-        headline.classList.add("is-changing");
-
-        setTimeout(() => {
-            current = (current + 1) % slides.length;
-
-            welcome.textContent = slides[current][0];
-            headline.textContent = slides[current][1];
-
-            welcome.classList.remove("is-changing");
-            headline.classList.remove("is-changing");
         }, 300);
 
     }, 3000);
