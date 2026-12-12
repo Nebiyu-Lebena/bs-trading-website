@@ -111,7 +111,7 @@ if (currentLanguage === "am") setLanguage("am");
 if (rotatingHeadline && rotatingWelcome) {
     const slides = {
         en: [
-            ["WELCOME TO BS TRADING PLC", "Building Opportunities."],
+            ["Building Opportunities."],
             ["YOUR TRUSTED BUSINESS PARTNER", "Creating Value."],
             ["GROWING WITH CONFIDENCE", "Growing Together."]
         ],
