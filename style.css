@@ -238,7 +238,14 @@ nav a:hover{
     margin-bottom:12px;
     transition:opacity .3s ease,transform .3s ease;
 }
-
+.hero-content h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
 .hero-rotating-title{
     width:100%;
     text-align:center;
@@ -1566,4 +1573,12 @@ footer .footer-social i{
     .project-gallery .photo-grid img{
         height:230px;
     }
+}
+.hero-content h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
 }
